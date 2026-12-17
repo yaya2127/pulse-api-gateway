@@ -1,0 +1,14 @@
+version: "1.4.0"
+mtls:
+  spiffe_enabled: true
+  trust_domain: "prod.pulse.internal"
+  svid_rotation_ratio: 0.5
+shadow_mirror:
+  enabled: true
+  default_sample_pct: 5
+openapi_validation:
+  strict_body_check: true
+chaos:
+  enabled: false
+websocket:
+  max_pending_bytes: 1048576
